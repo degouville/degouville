@@ -16,7 +16,7 @@ I’m a Canadian-French Senior Product Engineer with +12 YoE ↯
 <p>
 🔭 Currently working on some Raycast Extensions, MCP Servers, and Agentic CLI tools <br>
 👯 Looking to collaborate on Gen AI products <br>
-🌱 Also learning Elixir with Phoenix, and Go with Gin
+🌱 Also learning Elixir w/ Phoenix, and Go w/ Gin
 </p>
 
  
