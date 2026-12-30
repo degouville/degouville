@@ -13,12 +13,6 @@ I’m a Canadian-French Senior Product Engineer with +14 YoE ↯
   <a href="https://www.linkedin.com/in/degouville/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
-<p>
-🔭 Currently working on some Raycast Extensions, MCP Servers, and Agentic CLI tools <br>
-👯 Looking to collaborate on Gen AI products <br>
-🌱 Also learning Elixir w/ Phoenix, and Go w/ Gin
-</p>
-
  
 ## Key Skills
 <p>
